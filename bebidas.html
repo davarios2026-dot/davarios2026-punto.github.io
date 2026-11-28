@@ -1,271 +1,51 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bebidas | Davario's BAR VIP</title>
-
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bebidas | Davario's Mar & Tierra</title>
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;
- background:#090909;
- color:#fff;
- font-family:Arial,sans-serif;
-}
-header{
- text-align:center;
- padding:30px 15px;
- border-bottom:1px solid #c5a04a;
-}
-.logo{width:230px;max-width:80%}
-h1{
- color:#d7b45c;
- letter-spacing:3px;
- font-family:Georgia,serif;
-}
-.sub{color:#d7b45c;letter-spacing:4px}
-nav{
- display:flex;
- flex-wrap:wrap;
- justify-content:center;
- gap:10px;
- padding:18px 10px;
-}
-nav a{
- color:#d7b45c;
- border:1px solid #a9873c;
- padding:10px 13px;
- text-decoration:none;
- border-radius:5px;
- font-size:13px;
-}
-.contenedor{max-width:850px;margin:auto;padding:15px}
-h2{
- color:#d7b45c;
- text-align:center;
- border-bottom:1px solid #a9873c;
- padding-bottom:12px;
- margin-top:35px;
- font-family:Georgia,serif;
- letter-spacing:2px;
-}
-h3{color:#e5c879}
-.producto{
- display:flex;
- justify-content:space-between;
- align-items:center;
- gap:10px;
- padding:13px 8px;
- border-bottom:1px solid #292929;
-}
-.nombre{font-size:15px}
-.precio{
- color:#e4c16b;
- font-weight:bold;
- text-align:right;
- white-space:nowrap;
-}
-.detalle{color:#aaa;font-size:12px;margin-top:4px}
-.promo{
- background:#21130e;
- border:1px solid #b18b39;
- padding:16px;
- margin:15px 0;
- text-align:center;
- border-radius:8px;
-}
-.promo strong{color:#e7c46d;font-size:23px}
-.nota{
- text-align:center;
- color:#aaa;
- font-size:12px;
- margin:20px 0;
-}
-footer{
- text-align:center;
- color:#d7b45c;
- padding:35px 15px;
- border-top:1px solid #a9873c;
- margin-top:35px;
-}
-.inicio{
- display:block;
- text-align:center;
- margin:25px auto;
- color:#d7b45c;
- text-decoration:none;
-}
-</style>
-</head>
-
-<body>
-
-<header>
-<img src="Logo%20davarios.jpeg" class="logo"
-alt="Davario's Mar y Tierra">
-<h1>DAVARIO'S</h1>
-<div class="sub">BAR VIP · BEVERAGE SELECTION</div>
-</header>
-
-<nav>
-<a href="#cervezas">Cervezas</a>
-<a href="#preparadas">Preparadas</a>
-<a href="#cocteles">Cócteles</a>
-<a href="#licores">Licores</a>
-<a href="#promos">Promociones</a>
-<a href="#vinos">Vinos</a>
-</nav>
-
-<main class="contenedor">
-
-<section id="cervezas">
-<h2>CERVEZAS</h2>
-
-<div class="producto">
-<span class="nombre">Gallo</span>
-<span class="precio">Unidad Q22<br>Cubetazo Q110</span>
+:root{--gold:#d7b45c;--bg:#090909;--panel:#15110c;--muted:#cfc6b2}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#24180d,#090909 48%);color:#fff;font-family:Arial,sans-serif}
+header{text-align:center;padding:35px 16px 24px;border-bottom:1px solid #80632a}
+.logo{color:var(--gold);font-family:Georgia,serif;font-size:clamp(30px,6vw,52px);letter-spacing:3px}.sub{letter-spacing:5px;color:#ead9a6}
+h1{color:var(--gold);font-family:Georgia,serif;letter-spacing:2px;font-size:26px}
+main{max-width:1100px;margin:auto;padding:18px}
+section{margin:26px 0;padding:18px;background:rgba(18,14,10,.88);border:1px solid #80632a;border-radius:16px;box-shadow:0 0 18px #000}
+h2{margin:0 0 16px;color:var(--gold);font-family:Georgia,serif;font-size:24px;border-bottom:1px solid #80632a;padding-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.card{background:#080808;border:1px solid #8b6a2b;border-radius:12px;overflow:hidden}
+.card img{width:100%;height:190px;object-fit:cover;display:block}
+.caption{padding:12px;text-align:center}.caption strong{display:block;color:#f1d58a;font-size:17px}.price{color:#fff;font-size:19px;margin-top:5px}
+.lines{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0 25px}
+.line,.wine{display:flex;justify-content:space-between;gap:12px;padding:11px 3px;border-bottom:1px dotted #7e6638}
+.line b,.wine b{color:var(--gold);white-space:nowrap}.note{color:var(--muted);font-size:13px;line-height:1.5}
+footer{text-align:center;color:var(--gold);padding:24px}
+@media(max-width:520px){main{padding:10px}section{padding:13px}.card img{height:160px}}
+</style></head><body>
+<header><div class="logo">DAVARIO’S</div><div class="sub">MAR &amp; TIERRA</div><h1>MENÚ DE BEBIDAS</h1></header>
+<main>
+<section><h2>Cervezas y cubetazos</h2><div class="grid">
+<div class="card"><img src="imagenes/gallo.jpg"><div class="caption"><strong>Gallo</strong><div class="price">Unidad Q22 · Cubetazo Q110</div></div></div>
+<div class="card"><img src="imagenes/stella.jpg"><div class="caption"><strong>Stella Artois</strong><div class="price">Unidad Q30 · Cubetazo Q150</div></div></div>
+<div class="card"><img src="imagenes/michelob-ultra.jpg"><div class="caption"><strong>Michelob Ultra</strong><div class="price">Unidad Q30 · Cubetazo Q150</div></div></div>
+<div class="card"><img src="imagenes/artesanal-el-zapote.webp"><div class="caption"><strong>Artesanal El Zapote Porter</strong><div class="price">Q30</div></div></div>
 </div>
+<div class="lines">
+<div class="line"><span>Montecarlo</span><b>Unidad Q30 · Cubetazo Q150</b></div>
 
-<div class="producto">
-<span class="nombre">Stella</span>
-<span class="precio">Unidad Q30<br>Cubetazo Q150</span>
-</div>
-
-<div class="producto">
-<span class="nombre">Montecarlo</span>
-<span class="precio">Unidad Q30<br>Cubetazo Q150</span>
-</div>
-
-<div class="producto">
-<span class="nombre">ULTRA</span>
-<span class="precio">Unidad Q30<br>Cubetazo Q150</span>
-</div>
-
-<div class="producto">
-<span class="nombre">Corona</span>
-<span class="precio">Unidad Q25<br>Cubetazo Q130</span>
-</div>
-
-<div class="producto">
-<span class="nombre">Artesanal</span>
-<span class="precio">Q30</span>
-</div>
-
-</section>
-
-<section id="preparadas">
-<h2>BEBIDAS PREPARADAS</h2>
-
-<div class="producto">
-<span class="nombre">Malcriada</span>
-<span class="precio">Q50</span>
-</div>
-
-<div class="producto">
-<span class="nombre">Cevichela</span>
-<span class="precio">Q50</span>
-</div>
-
-</section>
-
-<section id="cocteles">
-<h2>COCTELERÍA</h2>
-
-<div class="producto"><span class="nombre">Aperol Spritz</span><span class="precio">Q45</span></div>
-<div class="producto"><span class="nombre">Cuba Libre</span><span class="precio">Q35</span></div>
-<div class="producto"><span class="nombre">Daiquiri de Fresas</span><span class="precio">Q40</span></div>
-<div class="producto"><span class="nombre">Gin Tónica Clásico</span><span class="precio">Q40</span></div>
-<div class="producto"><span class="nombre">Gin Tónica Frutos Rojos</span><span class="precio">Q45</span></div>
-<div class="producto"><span class="nombre">Margarita Clásica</span><span class="precio">Q40</span></div>
-<div class="producto"><span class="nombre">Bambi Blu</span><span class="precio">Q25</span></div>
-<div class="producto"><span class="nombre">Mojito</span><span class="precio">Q40</span></div>
-<div class="producto"><span class="nombre">Mojito Frutos Rojos</span><span class="precio">Q45</span></div>
-<div class="producto"><span class="nombre">Negroni</span><span class="precio">Q50</span></div>
-<div class="producto"><span class="nombre">Paloma</span><span class="precio">Q35</span></div>
-<div class="producto"><span class="nombre">Piña Colada</span><span class="precio">Q45</span></div>
-<div class="producto"><span class="nombre">Tequila Sonrisa</span><span class="precio">Q40</span></div>
-<div class="producto"><span class="nombre">Vodka Spritz</span><span class="precio">Q40</span></div>
-
-</section>
-
-<section id="licores">
-<h2>LICORES Y BOTELLAS</h2>
-
-<div class="producto">
-<span class="nombre">XL Sabores</span>
-<span class="precio">Trago Q35<br>Botella Q250</span>
-</div>
-
-<div class="producto">
-<span class="nombre">Venado Light</span>
-<span class="precio">Botella Q275</span>
-</div>
-
-<div class="producto">
-<span class="nombre">Whisky Ballantine's</span>
-<span class="precio">Trago Q35<br>Botella Q359</span>
-</div>
-
-<div class="producto">
-<span class="nombre">Ron Añejo 12 años</span>
-<span class="precio">Trago Q35</span>
-</div>
-
-<div class="producto">
-<span class="nombre">Ron Añejo 12 años</span>
-<span class="precio">Media botella Q250</span>
-</div>
-
-<div class="producto">
-<span class="nombre">Ron Añejo 15 años</span>
-<span class="precio">Trago Q40<br>Botella Q425</span>
-</div>
-
-</section>
-
-<section id="promos">
-<h2>PROMOCIONES ESPECIALES</h2>
-
-<div class="promo">
-<h3>RON AÑEJO 15 AÑOS + PINCHOS</h3>
-<strong>Q499</strong>
-</div>
-
-</section>
-
-<section id="vinos">
-<h2>DAVARIO'S WINE SELECTION</h2>
-
-<p class="nota">COPA 5 OZ (150 ML) · BOTELLA 750 ML</p>
-
-<h3>VINOS BLANCOS</h3>
-
-<div class="producto"><span class="nombre">Southern Ocean Sauvignon Blanc</span><span class="precio">Copa Q80<br>Botella Q375</span></div>
-<div class="producto"><span class="nombre">Amalaya Torrontés - Riesling</span><span class="precio">Copa Q65<br>Botella Q300</span></div>
-<div class="producto"><span class="nombre">Scarpetta Pinot Grigio</span><span class="precio">Copa Q95<br>Botella Q450</span></div>
-
-<h3>VINOS TINTOS</h3>
-
-<div class="producto"><span class="nombre">Catena La Consulta Malbec</span><span class="precio">Copa Q65<br>Botella Q300</span></div>
-<div class="producto"><span class="nombre">Montes Alpha Merlot</span><span class="precio">Copa Q110<br>Botella Q510</span></div>
-<div class="producto"><span class="nombre">Tectonia</span><span class="precio">Copa Q95<br>Botella Q450</span></div>
-<div class="producto"><span class="nombre">Celeste Crianza</span><span class="precio">Copa Q125<br>Botella Q570</span></div>
-<div class="producto"><span class="nombre">Montes Alpha Carmenère</span><span class="precio">Copa Q110<br>Botella Q510</span></div>
-<div class="producto"><span class="nombre">Beringer Knights Valley</span><span class="precio">Copa Q160<br>Botella Q750</span></div>
-<div class="producto"><span class="nombre">Southern Ocean Pinot Noir</span><span class="precio">Copa Q90<br>Botella Q425</span></div>
-
-</section>
-
-<a class="inicio" href="index.html">← VOLVER A DAVARIO'S</a>
-
-</main>
-
-<footer>
-DAVARIO'S MAR & TIERRA<br>
-BAR VIP<br>
-Gracias por preferirnos.
-</footer>
-
-</body>
-</html>
+<div class="line"><span>Corona</span><b>Unidad Q25 · Cubetazo Q130</b></div>
+</div></section>
+<section><h2>Bebidas preparadas</h2><div class="grid">
+<div class="card"><img src="imagenes/malcriada.jpg"><div class="caption"><strong>Malcriada</strong><div class="price">Q50</div></div></div>
+<div class="card"><img src="imagenes/cevichela.jpg"><div class="caption"><strong>Cevichela</strong><div class="price">Q50</div></div></div>
+</div></section>
+<section><h2>Cócteles</h2><div class="grid"><div class="card"><img src="imagenes/aperol-spritz.jpg" alt="Aperol Spritz"><div class="caption"><strong>Aperol Spritz</strong><div class="price">Q45</div></div></div><div class="card"><img src="imagenes/cuba-libre.jpg" alt="Cuba Libre"><div class="caption"><strong>Cuba Libre</strong><div class="price">Q35</div></div></div><div class="card"><img src="imagenes/daiquiri-fresas.jpg" alt="Daiquiri de Fresas"><div class="caption"><strong>Daiquiri de Fresas</strong><div class="price">Q40</div></div></div><div class="card"><img src="imagenes/gin-tonica-clasico.jpg" alt="Gin Tónica Clásico"><div class="caption"><strong>Gin Tónica Clásico</strong><div class="price">Q40</div></div></div><div class="card"><img src="imagenes/gin-tonica-frutos-rojos.jpg" alt="Gin Tónica Frutos Rojos"><div class="caption"><strong>Gin Tónica Frutos Rojos</strong><div class="price">Q45</div></div></div><div class="card"><img src="imagenes/margarita-clasica.jpg" alt="Margarita Clásica"><div class="caption"><strong>Margarita Clásica</strong><div class="price">Q40</div></div></div><div class="card"><img src="imagenes/bambi-blu.jpg" alt="Bambi Blu"><div class="caption"><strong>Bambi Blu</strong><div class="price">Q25</div></div></div><div class="card"><img src="imagenes/mojito.jpg" alt="Mojito"><div class="caption"><strong>Mojito</strong><div class="price">Q40</div></div></div><div class="card"><img src="imagenes/mojito-frutos-rojos.jpg" alt="Mojito Frutos Rojos"><div class="caption"><strong>Mojito Frutos Rojos</strong><div class="price">Q45</div></div></div><div class="card"><img src="imagenes/negroni.jpg" alt="Negroni"><div class="caption"><strong>Negroni</strong><div class="price">Q50</div></div></div><div class="card"><img src="imagenes/paloma.jpg" alt="Paloma"><div class="caption"><strong>Paloma</strong><div class="price">Q35</div></div></div><div class="card"><img src="imagenes/pina-colada.jpg" alt="Piña Colada"><div class="caption"><strong>Piña Colada</strong><div class="price">Q45</div></div></div><div class="card"><img src="imagenes/tequila-sonrisa.jpg" alt="Tequila Sonrisa"><div class="caption"><strong>Tequila Sonrisa</strong><div class="price">Q40</div></div></div><div class="card"><img src="imagenes/vodka-spritz.jpg" alt="Vodka Spritz"><div class="caption"><strong>Vodka Spritz</strong><div class="price">Q40</div></div></div></div><p class="note">Precios en quetzales.</p></section>
+<section><h2>Licores y botellas</h2><div class="grid">
+<div class="card"><img src="imagenes/botran-15.jpg"><div class="caption"><strong>Botran Reserva 15 años</strong><div class="price">Botella Q425 · Trago Q40</div></div></div>
+<div class="card"><img src="imagenes/botran-12.jpg"><div class="caption"><strong>Botran Reserva 12 años</strong><div class="price">Media botella Q250 · Trago Q35</div></div></div>
+<div class="card"><img src="imagenes/ballantines.jpg"><div class="caption"><strong>Ballantine’s Finest</strong><div class="price">Botella Q359 · Trago Q35</div></div></div>
+<div class="card"><img src="imagenes/xl-sabores.jpg"><div class="caption"><strong>XL Sabores</strong><div class="price">Botella Q250 · Trago Q35</div></div></div>
+<div class="card"><img src="imagenes/venado-light.jpg"><div class="caption"><strong>Venado Light</strong><div class="price">Botella Q275</div></div></div>
+<div class="card"><img src="imagenes/botran-15-pinchos.jpg"><div class="caption"><strong>Botran 15 años + 3 pinchos</strong><div class="price">Q499</div></div></div>
+</div></section>
+<section><h2>Wine Selection · Vinos blancos y tintos</h2><div class="lines"><div class="wine"><span>Southern Ocean Sauvignon Blanc</span><b>Copa Q80 · Botella Q375</b></div><div class="wine"><span>Amalaya Torrontés - Riesling</span><b>Copa Q65 · Botella Q300</b></div><div class="wine"><span>Scarpetta Pinot Grigio</span><b>Copa Q95 · Botella Q450</b></div><div class="wine"><span>Catena La Consulta Malbec</span><b>Copa Q65 · Botella Q300</b></div><div class="wine"><span>Montes Alpha Merlot</span><b>Copa Q110 · Botella Q510</b></div><div class="wine"><span>Tectonia</span><b>Copa Q95 · Botella Q450</b></div><div class="wine"><span>Celeste Crianza</span><b>Copa Q125 · Botella Q570</b></div><div class="wine"><span>Montes Alpha Carménère</span><b>Copa Q110 · Botella Q510</b></div><div class="wine"><span>Beringer Knights Valley</span><b>Copa Q160 · Botella Q750</b></div><div class="wine"><span>Southern Ocean Pinot Noir</span><b>Copa Q90 · Botella Q425</b></div></div><p class="note">Copa de 5 oz (150 ml) · Botella 750 ml. Precios en quetzales.</p></section>
+<footer>DAVARIO’S MAR &amp; TIERRA · Gracias por preferirnos.</footer>
+</main></body></html>
