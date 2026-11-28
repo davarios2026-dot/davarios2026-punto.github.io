@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carta Digital | Davario's</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+margin:0;
+background:#090909;
+color:white;
+font-family:Arial,sans-serif;
+text-align:center;
+}
+
+header{
+padding:45px 15px;
+background:linear-gradient(135deg,#21170e,#090909);
+border-bottom:1px solid #d7b45c;
+}
+
+h1{
+color:#d7b45c;
+font-family:Georgia,serif;
+font-size:38px;
+letter-spacing:3px;
+}
+
+header p{
+letter-spacing:4px;
+color:#e8d7a5;
+}
+
+main{
+max-width:850px;
+margin:auto;
+padding:35px 18px;
+}
+
+.opciones{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:22px;
+}
+
+.card{
+background:#17120d;
+border:1px solid #a17b35;
+border-radius:15px;
+overflow:hidden;
+}
+
+.card img{
+width:100%;
+height:210px;
+object-fit:cover;
+}
+
+.card h2{
+color:#d7b45c;
+font-family:Georgia,serif;
+}
+
+.btn{
+display:block;
+margin:20px;
+padding:15px;
+background:#d7b45c;
+color:#090909;
+text-decoration:none;
+font-weight:bold;
+border-radius:8px;
+}
+
+footer{
+padding:30px;
+color:#d7b45c;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>DAVARIO'S</h1>
+<p>MAR & TIERRA</p>
+<h2>CARTA DIGITAL</h2>
+</header>
+
+<main>
+
+<div class="opciones">
+
+<div class="card">
+<img src="gastronomia.jpg" alt="Comida">
+<h2>MENÚ DE COMIDA</h2>
+<p>Descubre nuestros sabores del mar y tierra.</p>
+<a class="btn" href="menu.html">VER MENÚ DE COMIDA</a>
+</div>
+
+<div class="card">
+<img src="bebidas.jpg" alt="Bebidas">
+<h2>MENÚ DE BEBIDAS</h2>
+<p>Conoce nuestra selección de bebidas y cócteles.</p>
+<a class="btn" href="bebidas.html">VER MENÚ DE BEBIDAS</a>
+</div>
+
+</div>
+
+</main>
+
+<footer>
+DAVARIO'S MAR & TIERRA<br>
+Gracias por preferirnos.
+</footer>
+
+</body>
+</html>
