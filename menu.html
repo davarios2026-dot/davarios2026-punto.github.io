@@ -1,120 +1,58 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090909">
-  <title>Menú digital | Davario's Mar & Tierra</title>
-
-  <style>
-    :root {
-      --oro: #d7b45c;
-      --fondo: #090909;
-      --borde: #5a4520;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      background: radial-gradient(ellipse at top, #21170e 0, var(--fondo) 48%);
-      color: #fff;
-      font-family: Arial, Helvetica, sans-serif;
-    }
-
-    header {
-      text-align: center;
-      padding: 30px 16px 22px;
-    }
-
-    header h1 {
-      margin: 0;
-      color: var(--oro);
-      font-family: Georgia, serif;
-      font-size: clamp(25px, 5vw, 38px);
-      letter-spacing: 3px;
-    }
-
-    header p {
-      margin: 9px 0 0;
-      color: #e8dfca;
-      letter-spacing: 3px;
-      font-size: 12px;
-    }
-
-    .linea {
-      width: 180px;
-      height: 1px;
-      background: var(--oro);
-      margin: 20px auto 0;
-    }
-
-    main {
-      width: min(850px, 100%);
-      margin: 0 auto;
-      padding: 8px 16px 35px;
-    }
-
-    .carta {
-      margin-bottom: 32px;
-    }
-
-    h2 {
-      text-align: center;
-      color: var(--oro);
-      font: 22px Georgia, serif;
-      letter-spacing: 2px;
-      margin: 12px 0 18px;
-    }
-
-    .carta img {
-      display: block;
-      width: 100%;
-      height: auto;
-      border: 1px solid var(--borde);
-      border-radius: 8px;
-      box-shadow: 0 8px 22px #0009;
-    }
-
-    footer {
-      text-align: center;
-      padding: 22px 12px 32px;
-      color: var(--oro);
-      border-top: 1px solid #49391e;
-      font-size: 12px;
-      letter-spacing: 1.5px;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="Menú digital de Davario’s Mar & Tierra: comida, tragos y cervezas.">
+<title>Menú digital | Davario’s Mar & Tierra</title>
+<style>
+:root{--gold:#d9ad50;--gold2:#f5d88c;--white:#f6f2e9}
+*{box-sizing:border-box}
+body{margin:0;background:#090909;color:var(--white);font-family:Georgia,'Times New Roman',serif}
+header{text-align:center;padding:22px 14px 10px}
+.brand{color:var(--gold2);font-size:clamp(24px,5vw,34px);letter-spacing:.18em;margin:0}
+.subtitle{color:#d8cba9;letter-spacing:.24em;text-transform:uppercase;font-size:12px;margin-top:6px}
+.rule{height:1px;max-width:180px;background:var(--gold);margin:16px auto 8px}
+main{width:min(900px,100%);margin:0 auto;padding:0 12px 28px}
+.tabs{display:flex;gap:10px;position:sticky;top:0;z-index:5;background:#090909;padding:12px 0}
+.tabs button{flex:1;border:1px solid var(--gold);background:#17130d;color:var(--gold2);padding:13px 8px;border-radius:7px;font:600 15px Georgia,serif;cursor:pointer}
+.tabs button.active{background:linear-gradient(135deg,#d6a644,#f2d68a);color:#17110a}
+.menu-panel{text-align:center;padding:6px 0 12px}
+.menu-panel img{display:block;width:100%;height:auto;max-width:760px;margin:0 auto;border:1px solid #80632a;border-radius:3px;box-shadow:0 8px 28px #000b}
+.hidden{display:none!important}
+footer{text-align:center;border-top:1px solid #6f5426;padding:18px 12px 26px;color:#cfc6b2;font-size:12px;letter-spacing:.08em}
+@media(max-width:480px){header{padding-top:17px}.tabs button{font-size:13px;padding:12px 5px}main{padding-left:8px;padding-right:8px}}
+</style>
 </head>
-
 <body>
-
-  <header>
-    <h1>MENÚ DIGITAL</h1>
-    <p>DAVARIO'S · MAR &amp; TIERRA</p>
-    <div class="linea"></div>
-  </header>
-
-  <main>
-
-    <section class="carta">
-      <h2>MENÚ DE COMIDA</h2>
-      <img src="menu-comida.webp"
-           alt="Menú de comida Davario's Mar y Tierra">
-    </section>
-
-    <section class="carta">
-      <h2>CARTA DE BEBIDAS</h2>
-      <img src="carta-bebidas.webp"
-           alt="Carta de bebidas Davario's Mar y Tierra">
-    </section>
-
-  </main>
-
-  <footer>
-    DAVARIO'S MAR &amp; TIERRA<br>
-    Gracias por visitarnos.
-  </footer>
-
+<header>
+<h1 class="brand">DAVARIO’S</h1>
+<div class="subtitle">MAR &amp; TIERRA</div>
+<div class="rule"></div>
+</header>
+<main>
+<nav class="tabs" aria-label="Secciones del menú">
+<button id="foodBtn" class="active" type="button" onclick="showMenu('food')">Menú de comida</button>
+<button id="drinkBtn" type="button" onclick="showMenu('drink')">Carta de bebidas</button>
+</nav>
+<section id="foodMenu" class="menu-panel" aria-label="Menú de comida">
+<img src="menu-comida.webp" alt="Menú de comida Davario’s Mar y Tierra" loading="eager">
+</section>
+<section id="drinkMenu" class="menu-panel hidden" aria-label="Carta de bebidas">
+<img src="carta-bebidas.webp" alt="Carta de bebidas Davario’s Mar y Tierra" loading="lazy">
+</section>
+</main>
+<footer>DAVARIO’S MAR &amp; TIERRA · Gracias por visitarnos</footer>
+<script>
+function showMenu(which){
+ const food=which==='food';
+ document.getElementById('foodMenu').classList.toggle('hidden',!food);
+ document.getElementById('drinkMenu').classList.toggle('hidden',food);
+ document.getElementById('foodBtn').classList.toggle('active',food);
+ document.getElementById('drinkBtn').classList.toggle('active',!food);
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
 </body>
 </html>
