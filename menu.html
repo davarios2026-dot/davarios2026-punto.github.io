@@ -19,7 +19,7 @@ main{width:min(900px,100%);margin:0 auto;padding:0 12px 28px}
 .tabs button{flex:1;border:1px solid var(--gold);background:#17130d;color:var(--gold2);padding:13px 8px;border-radius:7px;font:600 15px Georgia,serif;cursor:pointer}
 .tabs button.active{background:linear-gradient(135deg,#d6a644,#f2d68a);color:#17110a}
 .menu-panel{text-align:center;padding:6px 0 12px}
-.menu-panel img{display:block;width:100%;height:auto;max-width:760px;margin:0 auto;border:1px solid #80632a;border-radius:3px;box-shadow:0 8px 28px #000b}
+.menu-panel img{display:block;width:100%;height:auto;max-width:760px;margin:0 auto;border:1px solid #80632a;border-radius:3px;box-shadow:0 8px 28px #000b}.category-sheet{margin:0 auto 18px}.category-sheet:last-child{margin-bottom:0}
 .hidden{display:none!important}
 footer{text-align:center;border-top:1px solid #6f5426;padding:18px 12px 26px;color:#cfc6b2;font-size:12px;letter-spacing:.08em}
 @media(max-width:480px){header{padding-top:17px}.tabs button{font-size:13px;padding:12px 5px}main{padding-left:8px;padding-right:8px}}
@@ -37,7 +37,21 @@ footer{text-align:center;border-top:1px solid #6f5426;padding:18px 12px 26px;col
 <button id="drinkBtn" type="button" onclick="showMenu('drink')">Carta de bebidas</button>
 </nav>
 <section id="foodMenu" class="menu-panel" aria-label="Menú de comida">
-<img src="menu-comida-actualizada.png" alt="Menú de comida Davario’s Mar y Tierra" loading="eager">
+<article class="category-sheet" aria-label="Mariscos">
+<img src="mariscos.webp" alt="Menú de Mariscos de Davario’s Mar y Tierra" loading="eager">
+</article>
+<article class="category-sheet" aria-label="Carnes">
+<img src="carnes.webp" alt="Menú de Carnes de Davario’s Mar y Tierra" loading="lazy">
+</article>
+<article class="category-sheet" aria-label="Hamburguesas">
+<img src="hamburguesas.webp" alt="Menú de Hamburguesas de Davario’s Mar y Tierra" loading="lazy">
+</article>
+<article class="category-sheet" aria-label="Especialidades">
+<img src="especialidades.webp" alt="Menú de Especialidades de Davario’s Mar y Tierra" loading="lazy">
+</article>
+<article class="category-sheet" aria-label="Para compartir">
+<img src="para-compartir.webp" alt="Menú para compartir de Davario’s Mar y Tierra" loading="lazy">
+</article>
 </section>
 <section id="drinkMenu" class="menu-panel hidden" aria-label="Carta de bebidas">
 <img src="carta-bebidas.webp" alt="Carta de bebidas Davario’s Mar y Tierra" loading="lazy">
